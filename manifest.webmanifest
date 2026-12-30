@@ -1,0 +1,20 @@
+{
+  "name": "AI EDITOR - Chỉnh sửa ảnh & văn bản",
+  "short_name": "AI EDITOR",
+  "description": "Ứng dụng chỉnh sửa văn bản và hình ảnh trên web và iPhone",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f3f5f9",
+  "theme_color": "#101827",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
